@@ -84,7 +84,7 @@
   .list li.marquee .t { text-overflow: clip; }
   .list li.marquee .t > span { display: inline-block; transition: translate linear .2s; } /* distance + duration set on the span by sidebar.js */
   @media (prefers-reduced-motion: reduce) { .list li.marquee .t { text-overflow: ellipsis; } .list li.marquee .t > span { display: inline; } }
-  .list .x { width: 22px; height: 22px; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: 15px; line-height: 1; }
+  .list .x { width: 22px; height: 22px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: 15px; line-height: 1; }
   @media (hover: hover) and (pointer: fine) { /* hover-revealed only where hover exists */
     .list .x { visibility: hidden; }
     .list li:hover .x, .list li:focus-within .x { visibility: visible; } /* hidden also drops them from the tab order: show while tabbing through */
