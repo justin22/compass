@@ -138,6 +138,7 @@ async function openPin(b) {
   if (embed) close();
 }
 const BACK = '<svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>';
+const RELOAD = '<svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>';
 const MORE = '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>';
 
 // ⋯ on a pinned row: the less-used actions in a menu, so the row keeps few icons. A popover: Esc and click-away close it.
@@ -292,7 +293,7 @@ function tabItem(t) {
     pin.innerHTML = PIN;
     li.append(pin);
   }
-  li.append(iconButton('', PIN, 'Pin', () => pinTab(t)), closeButton(t));
+  li.append(iconButton('', RELOAD, 'Reload', () => chrome.tabs.reload(t.id)), iconButton('', PIN, 'Pin', () => pinTab(t)), closeButton(t));
 
   // marquee: on hover, slide a truncated title to its end and stop there
   li.onmouseenter = () => {

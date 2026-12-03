@@ -41,7 +41,7 @@ Shortcuts are written for Mac. On Windows and Linux, read `Cmd` as `Ctrl`. Chang
 
 ### Sidebar
 
-`Cmd+Shift+S`, or rest your mouse on the left edge of the window. A vertical list of your open tabs, floating over the page. Click a tab to switch to it. Drag to reorder. Middle-click to close.
+`Cmd+Shift+S`, or rest your mouse on the left edge of the window. A vertical list of your open tabs, floating over the page. Click a tab to switch to it. Drag to reorder. Middle-click to close. Hover a tab for buttons to reload, pin or close it.
 
 - An address field at the top shows the current site. Click it to edit, Enter to navigate.
 - A pin button keeps the sidebar open as a docked side panel. Click it again to close.
